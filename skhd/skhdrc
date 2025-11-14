@@ -1,0 +1,50 @@
+# Switch window focus and orientation
+# cmd - h : yabai -m window --focus west
+cmd - j : yabai -m window --focus south
+cmd - k : yabai -m window --focus north
+cmd - l : yabai -m window --focus east
+cmd - r : yabai -m space --rotate 90
+
+
+# Switch space focus
+cmd - 1 : yabai -m space --focus 1
+cmd - 2 : yabai -m space --focus 2
+cmd - 3 : yabai -m space --focus 3
+cmd - 4 : yabai -m space --focus 4
+cmd - 5 : yabai -m space --focus 5
+cmd - 6 : yabai -m space --focus 6
+cmd - 7 : yabai -m space --focus 7
+cmd - 8 : yabai -m space --focus 8
+cmd - 9 : yabai -m space --focus 9
+
+
+# Move active window to another desktop
+cmd + shift - 1 : yabai -m window --space 1; yabai -m space --focus 1
+cmd + shift - 2 : yabai -m window --space 2; yabai -m space --focus 2
+cmd + shift - 3 : yabai -m window --space 3; yabai -m space --focus 3
+cmd + shift - 4 : yabai -m window --space 4; yabai -m space --focus 4
+cmd + shift - 5 : yabai -m window --space 5; yabai -m space --focus 5
+cmd + shift - 6 : yabai -m window --space 6; yabai -m space --focus 6
+cmd + shift - 7 : yabai -m window --space 7; yabai -m space --focus 7
+cmd + shift - 8 : yabai -m window --space 8; yabai -m space --focus 8
+cmd + shift - 9 : yabai -m window --space 9; yabai -m space --focus 9
+
+# Open applications
+cmd - return : open -n -a "kitty"
+cmd + shift - b : open -n -a "Thorium" --args --profile-directory="Profile 1"
+cmd + shift - c : open -n -a "Calendar"
+cmd + shift - r : open -n -a "Reminders"
+cmd + shift - m : open -n -a "Mail"
+cmd + alt - t : open -n -a "Messages"
+cmd + shift - s : open -a "Screenshot"
+cmd + shift - o : open -n -a "Obsidian"
+
+# Run Scripts
+cmd + shift - p : bash ~/scripts/push.sh
+
+#Toggle opacity
+cmd + alt - o : bash ~/scripts/yabai_toggle_opacity.sh
+
+#Adjust Active Opacity
+cmd + alt - j : bash ~/scripts/yabai_see_through.sh
+cmd + alt - k : bash ~/scripts/yabai_opaque.sh
